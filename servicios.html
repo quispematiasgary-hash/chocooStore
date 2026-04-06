@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChocoStore - Servicios</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <style>
+        /* Efecto de escala para los servicios */
+        .hover-scale {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        .hover-scale:hover {
+            transform: scale(1.03);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3) !important;
+        }
+    </style>
+</head>
+
+<body style="background-color:#f3e2c7;">
+
+<nav class="navbar navbar-expand-lg sticky-top" style="background-color:#c89b5b;">
+  <div class="container">
+    <a class="navbar-brand text-white fw-bold" href="index.html">ChocoStore</a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link text-white" href="index.html">Inicio</a>
+        <a class="nav-link text-white" href="quienessomos.html">Quienes Somos</a>
+        <a class="nav-link text-white" href="galeria.html">Productos</a>
+        <a class="nav-link text-white active fw-bold" href="servicios.html">Servicios</a>
+        <a class="nav-link text-white" href="blog.html">Blog</a>
+        <a class="nav-link text-white" href="contactos.html">Contactos</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="position-relative overflow-hidden">
+
+    <div class="container-fluid d-flex align-items-center justify-content-center text-center text-white"
+         style="
+         background-image: linear-gradient(rgba(90,46,15,0.7), rgba(90,46,15,0.7)), 
+         url('img/servi.jpg');
+         background-size: cover;
+         background-position: center;
+         height: 300px;
+         padding-bottom:120px;
+         ">
+
+        <div>
+            <h1 class="display-4 fw-bold">Nuestros Servicios</h1>
+            <p class="lead">Calidad y dulzura en cada detalle</p>
+        </div>
+
+    </div>
+
+    <div style="line-height:0; position:absolute; bottom:0; width:100%;">
+        <svg viewBox="0 0 1440 150" preserveAspectRatio="none"
+             style="display:block; width:100%; height:130px;">
+            <path d="M0,50 C200,120 400,0 600,60 C800,120 1000,20 1200,60 C1300,80 1400,40 1440,60 L1440,150 L0,150 Z"
+                  style="fill:#f3e2c7;"></path>
+            <path d="M0,70 C300,140 500,20 800,80 C1100,140 1300,40 1440,80 L1440,150 L0,150 Z"
+                  style="fill:#f3e2c7; opacity:0.6;"></path>
+        </svg>
+    </div>
+
+</div>
+
+<div class="container my-5">
+
+    <h2 class="text-center fw-bold mb-5" style="color:#5a2e0f;">¿Qué ofrecemos para ti?</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-6">
+            <div class="d-flex align-items-center text-white p-4 rounded-4 shadow-lg hover-scale"
+                 style="height:220px; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('img/chocombo.jpg'); background-size: cover; background-position: center;">
+                <div style="max-width:80%;">
+                    <h4 class="fw-bold"><i class="bi bi-shop me-2"></i>Venta de Chocolates</h4>
+                    <p>Productos artesanales de alta calidad con sabores únicos y materias primas seleccionadas.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="d-flex align-items-center text-white p-4 rounded-4 shadow-lg hover-scale"
+                 style="height:220px; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('img/servi.jpg'); background-size: cover; background-position: center;">
+                <div style="max-width:80%;">
+                    <h4 class="fw-bold"><i class="bi bi-gift me-2"></i>Regalos Personalizados</h4>
+                    <p>Creamos detalles únicos con mensajes y empaques especiales para sorprender.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="d-flex align-items-center text-white p-4 rounded-4 shadow-lg hover-scale"
+                 style="height:220px; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('img/envioschocolate.jpg'); background-size: cover; background-position: center;">
+                <div style="max-width:80%;">
+                    <h4 class="fw-bold"><i class="bi bi-truck me-2"></i>Entrega a Domicilio</h4>
+                    <p>Recibe tus chocolates frescos y en perfecto estado sin salir de tu hogar.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="d-flex align-items-center text-white p-4 rounded-4 shadow-lg hover-scale"
+                 style="height:220px; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('img/evento.jpg'); background-size: cover; background-position: center;">
+                <div style="max-width:80%;">
+                    <h4 class="fw-bold"><i class="bi bi-calendar-event me-2"></i>Eventos Sociales</h4>
+                    <p>Mesas de dulces y recuerdos para bodas, bautizos y cumpleaños inolvidables.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="d-flex align-items-center text-white p-4 rounded-4 shadow-lg hover-scale"
+                 style="height:220px; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('img/expchocolate.jpg'); background-size: cover; background-position: center;">
+                <div style="max-width:80%;">
+                    <h4 class="fw-bold"><i class="bi bi-building me-2"></i>Pedidos Corporativos</h4>
+                    <p>Regalos empresariales de alta gama con el logotipo de tu marca.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="d-flex align-items-center text-white p-4 rounded-4 shadow-lg hover-scale"
+                 style="height:220px; background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('img/taller.jpg'); background-size: cover; background-position: center;">
+                <div style="max-width:80%;">
+                    <h4 class="fw-bold"><i class="bi bi-mortarboard me-2"></i>Talleres de Cacao</h4>
+                    <p>Aprende el arte de la chocolatería de la mano de nuestros maestros expertos.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer style="background-color:#5a2e0f;" class="text-white pt-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <h5 class="fw-bold">ChocoStore</h5>
+                <p>Chocolate artesanal con amor y tradición.</p>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h5>Enlaces</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-white text-decoration-none">Inicio</a></li>
+                    <li><a href="galeria.html" class="text-white text-decoration-none">Productos</a></li>
+                    <li><a href="servicios.html" class="text-white text-decoration-none">Servicios</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h5>Síguenos</h5>
+                <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-white fs-4"><i class="bi bi-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="text-center py-3 mt-3" style="background-color:#3e1f08;">
+        © 2026 ChocoStore - Todos los derechos reservados
+    </div>
+</footer>
+
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

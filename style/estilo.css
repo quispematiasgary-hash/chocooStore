@@ -1,0 +1,5 @@
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 2px solid #c89b5b;
+}

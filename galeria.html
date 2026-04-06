@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChocoStore - Productos</title>
+
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <style>
+        body{
+            background-color:#f3e2c7;
+        }
+
+        .hover-scale:hover{
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+        .product-card{
+            border-radius:20px;
+            overflow:hidden;
+            position:relative;
+        }
+
+        .product-img{
+            height:260px;
+            object-fit:cover;
+        }
+
+        .overlay{
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+            opacity:0;
+            transition:0.3s;
+        }
+
+        .product-card:hover .overlay{
+            opacity:1;
+        }
+
+        .overlay-content{
+            position:absolute;
+            top:50%;
+            left:50%;
+            transform:translate(-50%, -50%);
+            color:white;
+            text-align:center;
+        }
+
+        .price{
+            font-size:20px;
+            font-weight:bold;
+            color:#5a2e0f;
+        }
+
+        .btn-buy{
+            background:#5a2e0f;
+            color:white;
+            border-radius:20px;
+        }
+
+        .btn-buy:hover{
+            background:#3e1f08;
+            color:white;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top" style="background-color:#c89b5b;">
+  <div class="container">
+    <a class="navbar-brand text-white fw-bold" href="index.html">ChocoStore</a>
+
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link text-white" href="index.html">Inicio</a>
+        <a class="nav-link text-white" href="quienessomos.html">Quienes Somos</a>
+        <a class="nav-link text-white active" href="#">Productos</a>
+        <a class="nav-link text-white" href="servicios.html">Servicios</a>
+        <a class="nav-link text-white" href="blog.html">Blog</a>
+        <a class="nav-link text-white" href="contactos.html">Contactos</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="position-relative overflow-hidden">
+
+    <div class="container-fluid text-center text-white d-flex align-items-center justify-content-center"
+         style="
+         background-image: linear-gradient(rgba(90,46,15,0.7), rgba(90,46,15,0.7)), url('img/gale7.jpg');
+         background-size: cover;
+         background-position: center;
+         height:300px;
+         padding-bottom:100px;
+         ">
+
+        <div>
+            <h1 class="display-4 fw-bold">Nuestros Productos 🍫</h1>
+            <p class="lead">Calidad premium en cada bocado</p>
+        </div>
+
+    </div>
+
+    <div style="line-height:0; position:absolute; bottom:0; width:100%;">
+        <svg viewBox="0 0 1440 150" preserveAspectRatio="none"
+             style="display:block; width:100%; height:130px;">
+             
+            <path d="M0,50 C200,120 400,0 600,60 C800,120 1000,20 1200,60 C1300,80 1400,40 1440,60 L1440,150 L0,150 Z"
+                  style="fill:#f3e2c7;"></path>
+
+        </svg>
+    </div>
+
+</div>
+
+<div class="container my-5">
+
+    <h2 class="text-center fw-bold mb-5" style="color:#5a2e0f;">
+        Catálogo de Chocolates
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card product-card shadow hover-scale border-0">
+
+                <img src="img/gale1.jpeg" class="product-img w-100">
+
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h5>Chocolate Negro</h5>
+                        <p>Intenso y puro</p>
+                    </div>
+                </div>
+
+                <div class="card-body text-center">
+                    <h6 class="fw-bold">Chocolate Negro</h6>
+                    <p class="small">El clásico con alto porcentaje de cacao.</p>
+                    <p class="price">32 Bs</p>
+                    <a href="#" class="btn btn-buy btn-sm">Comprar</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card product-card shadow hover-scale border-0">
+
+                <img src="img/gale2.jpeg" class="product-img w-100">
+
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h5>Chocolate con Leche</h5>
+                        <p>Suave y cremoso</p>
+                    </div>
+                </div>
+
+                <div class="card-body text-center">
+                    <h6 class="fw-bold">Chocolate con Leche</h6>
+                    <p class="small">Perfecto para todos los gustos.</p>
+                    <p class="price">28 Bs</p>
+                    <a href="#" class="btn btn-buy btn-sm">Comprar</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card product-card shadow hover-scale border-0">
+
+                <img src="img/gale3.jpeg" class="product-img w-100">
+
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h5>Bombones</h5>
+                        <p>Rellenos especiales</p>
+                    </div>
+                </div>
+
+                <div class="card-body text-center">
+                    <h6 class="fw-bold">Bombones</h6>
+                    <p class="small">Sabores únicos y elegantes.</p>
+                    <p class="price">35 Bs</p>
+                    <a href="#" class="btn btn-buy btn-sm">Comprar</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card product-card shadow hover-scale border-0">
+
+                <img src="img/gale4.jpeg" class="product-img w-100">
+
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h5>Chocolate Blanco</h5>
+                        <p>Dulce y delicado</p>
+                    </div>
+                </div>
+
+                <div class="card-body text-center">
+                    <h6 class="fw-bold">Chocolate Blanco</h6>
+                    <p class="small">Textura suave y sabor dulce.</p>
+                    <p class="price">30 Bs</p>
+                    <a href="#" class="btn btn-buy btn-sm">Comprar</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card product-card shadow hover-scale border-0">
+
+                <img src="img/gale5.jpeg" class="product-img w-100">
+
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h5>Pack Regalo</h5>
+                        <p>Ideal para sorprender</p>
+                    </div>
+                </div>
+
+                <div class="card-body text-center">
+                    <h6 class="fw-bold">Pack Regalo</h6>
+                    <p class="small">Variedad de chocolates premium.</p>
+                    <p class="price">60 Bs</p>
+                    <a href="#" class="btn btn-buy btn-sm">Comprar</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card product-card shadow hover-scale border-0">
+
+                <img src="img/gale6.jpeg" class="product-img w-100">
+
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h5>Edición Especial</h5>
+                        <p>Limitado</p>
+                    </div>
+                </div>
+
+                <div class="card-body text-center">
+                    <h6 class="fw-bold">Edición Especial</h6>
+                    <p class="small">Sabores exclusivos de temporada.</p>
+                    <p class="price">45 Bs</p>
+                    <a href="#" class="btn btn-buy btn-sm">Comprar</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="container-fluid text-center text-white py-5" style="background-color:#c89b5b;">
+    <h2>¿Listo para probar algo increíble?</h2>
+    <a href="" class="btn btn-dark mt-3">Comprar ahora</a>
+</div>
+
+<footer style="background-color:#5a2e0f;" class="text-white pt-4">
+
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-4">
+                <h5>ChocoStore</h5>
+                <p>Chocolate artesanal con amor.</p>
+            </div>
+
+            <div class="col-md-4">
+                <h5>Enlaces</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-white">Inicio</a></li>
+                    <li><a href="#" class="text-white">Productos</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h5>Redes</h5>
+                <i class="bi bi-facebook fs-4 me-2"></i>
+                <i class="bi bi-instagram fs-4 me-2"></i>
+                <i class="bi bi-whatsapp fs-4"></i>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="text-center py-3" style="background-color:#3e1f08;">
+        © 2026 ChocoStore
+    </div>
+
+</footer>
+
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

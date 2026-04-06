@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChocoStore - Quienes Somos</title>
+
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            background-color: #f3e2c7;
+        }
+
+        /* EFECTOS DE ESCALA */
+        .hover-scale {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .hover-scale:hover {
+            transform: scale(1.03);
+        }
+
+        .img-texto {
+            border-radius: 20px;
+            width: 100%;
+            max-width: 500px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .section-text {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #5a2e0f;
+        }
+
+        .card-custom {
+            border-radius: 20px;
+            background: #fff;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            height: 100%;
+        }
+
+        .highlight {
+            background: #c89b5b;
+            color: white;
+            border-radius: 20px;
+            padding: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top" style="background-color:#c89b5b;">
+  <div class="container">
+    <a class="navbar-brand text-white fw-bold" href="index.html">ChocoStore</a>
+
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link text-white" href="index.html">Inicio</a>
+        <a class="nav-link text-white active fw-bold" href="quienessomos.html">Quienes Somos</a>
+        <a class="nav-link text-white" href="galeria.html">Productos</a>
+        <a class="nav-link text-white" href="servicios.html">Servicios</a>
+        <a class="nav-link text-white" href="blog.html">Blog</a>
+        <a class="nav-link text-white" href="contactos.html">Contactos</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="position-relative overflow-hidden">
+
+    <div class="container-fluid text-center text-white d-flex align-items-center justify-content-center"
+         style="
+         background-image: linear-gradient(rgba(90,46,15,0.7), rgba(90,46,15,0.7)), url('img/quies.jpeg');
+         background-size: cover;
+         background-position: center;
+         height: 350px;
+         padding-bottom: 100px;
+         ">
+
+        <div>
+            <h1 class="display-4 fw-bold">Nuestra Esencia</h1>
+            <p class="lead">Tradición artesanal convertida en chocolate</p>
+        </div>
+
+    </div>
+
+    <div style="line-height:0; position:absolute; bottom:0; width:100%;">
+        <svg viewBox="0 0 1440 150" preserveAspectRatio="none"
+             style="display:block; width:100%; height:120px;">
+             
+            <path d="M0,50 C200,120 400,0 600,60 C800,120 1000,20 1200,60 C1300,80 1400,40 1440,60 L1440,150 L0,150 Z"
+                  style="fill:#f3e2c7;"></path>
+        </svg>
+    </div>
+
+</div>
+
+<div class="container my-5">
+    <div class="row align-items-center g-5">
+        <div class="col-md-6">
+            <h2 class="fw-bold mb-3" style="color:#5a2e0f;">Nuestra Historia</h2>
+
+            <p class="section-text">
+                <strong>ChocoStore</strong> nació del sueño de rescatar las técnicas tradicionales de chocolatería, combinándolas con la innovación de sabores contemporáneos para crear experiencias sensoriales únicas.
+            </p>
+
+            <p class="section-text">
+                Seleccionamos personalmente cada grano de cacao de cultivos responsables, asegurando que cada tableta y bombón que sale de nuestro taller cumpla con los más altos estándares de calidad y ética.
+            </p>
+
+            <p class="section-text">
+                Para nosotros, el chocolate es más que un dulce; es un lenguaje que conecta momentos especiales con las personas que más quieres.
+            </p>
+        </div>
+
+        <div class="col-md-6 text-center">
+            <img src="img/quienes1.jpeg" class="img-texto shadow hover-scale" alt="Nuestro taller de chocolate">
+        </div>
+    </div>
+</div>
+
+<div class="container my-5">
+    <div class="row g-4 text-center">
+        <div class="col-md-6">
+            <div class="card-custom hover-scale border-0">
+                <div class="mb-3">
+                    <i class="bi bi-bullseye fs-1" style="color:#c89b5b;"></i>
+                </div>
+                <h4 class="fw-bold" style="color:#5a2e0f;">Misión</h4>
+                <p class="text-muted">
+                    Inspirar felicidad y crear momentos inolvidables a través de chocolates artesanales de excelencia, respetando siempre el origen del cacao y el bienestar de nuestros productores.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card-custom hover-scale border-0">
+                <div class="mb-3">
+                    <i class="bi bi-eye fs-1" style="color:#c89b5b;"></i>
+                </div>
+                <h4 class="fw-bold" style="color:#5a2e0f;">Visión</h4>
+                <p class="text-muted">
+                    Consolidarnos para el 2030 como la marca líder en chocolatería artesanal de Bolivia, siendo reconocidos internacionalmente por nuestra innovación constante y compromiso social.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mb-5">
+    <div class="highlight text-center shadow">
+        <h3 class="fw-bold mb-4">Nuestros Valores</h3>
+        <div class="row g-3">
+            <div class="col-6 col-md-3">
+                <i class="bi bi-heart-fill"></i><br>Pasión
+            </div>
+            <div class="col-6 col-md-3">
+                <i class="bi bi-star-fill"></i><br>Calidad
+            </div>
+            <div class="col-6 col-md-3">
+                <i class="bi bi-lightbulb-fill"></i><br>Innovación
+            </div>
+            <div class="col-6 col-md-3">
+                <i class="bi bi-people-fill"></i><br>Compromiso
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer style="background-color:#5a2e0f;" class="text-white pt-5">
+    <div class="container">
+        <div class="row text-center text-md-start">
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold">ChocoStore</h5>
+                <p>Chocolate artesanal con amor y tradición desde La Paz para el mundo.</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5>Enlaces Rápidos</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-white text-decoration-none">Inicio</a></li>
+                    <li><a href="galeria.html" class="text-white text-decoration-none">Nuestros Productos</a></li>
+                    <li><a href="contactos.html" class="text-white text-decoration-none">Ubicación</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5>Síguenos</h5>
+                <div class="fs-3">
+                    <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center py-3 mt-3" style="background-color:#3e1f08;">
+        <small>© 2026 ChocoStore - Todos los derechos reservados</small>
+    </div>
+</footer>
+
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
